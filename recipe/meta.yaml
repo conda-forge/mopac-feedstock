@@ -1,5 +1,5 @@
 {% set name = "mopac" %}
-{% set version = "23.2.5" %}
+{% set version = "23.2.6" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/openmopac/mopac/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: febb957baed8445a60660859cd2b845dc166ecf48a03c6d55babe86e88cc0470
+  sha256: 55aa6e48856ab6373eaa45ace3ce04db6a831f8e0800ba158e87ab98d9b9cfa4
 
 build:
   number: 0
